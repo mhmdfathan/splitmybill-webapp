@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+/* Global base (keep minimal; utilities will be applied via class names) */
+body {
+	background-color: hsl(var(--b1));
+	color: hsl(var(--bc));
+	margin: 0;
+	font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
